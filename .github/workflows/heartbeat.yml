@@ -1,0 +1,17 @@
+name: HEARTBEAT TEST
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "*/5 * * * *"
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print current time
+        run: |
+          echo "GitHub Schedule is working!"
+          date
